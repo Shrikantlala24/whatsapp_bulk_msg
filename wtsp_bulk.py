@@ -16,16 +16,18 @@ from pathlib import Path
 
 participants = [
     # SOLOS
-    {"name": "<SOLO_NAME_1>", "phone": "+<COUNTRY_CODE><NUMBER>", "type": "Solo", "team": ""},
-    {"name": "<SOLO_NAME_2>", "phone": "+<COUNTRY_CODE><NUMBER>", "type": "Solo", "team": ""},
+    # {"name": "<SOLO_NAME_1>", "phone": "+<COUNTRY_CODE><NUMBER>", "type": "Solo", "team": ""},
+    # {"name": "<SOLO_NAME_2>", "phone": "+<COUNTRY_CODE><NUMBER>", "type": "Solo", "team": ""},
 
-    # TEAM 1
-    {"name": "<TEAM_1_LEADER>", "phone": "+<COUNTRY_CODE><NUMBER>", "type": "Team Leader", "team": "Team 1"},
-    {"name": "<TEAM_1_MEMBER_1>", "phone": "+<COUNTRY_CODE><NUMBER>", "type": "Member", "team": "Team 1"},
+    # # TEAM 1
+    # {"name": "<TEAM_1_LEADER>", "phone": "+<COUNTRY_CODE><NUMBER>", "type": "Team Leader", "team": "Team 1"},
+    # {"name": "<TEAM_1_MEMBER_1>", "phone": "+<COUNTRY_CODE><NUMBER>", "type": "Member", "team": "Team 1"},
 
-    # TEAM 2
-    {"name": "<TEAM_2_LEADER>", "phone": "+<COUNTRY_CODE><NUMBER>", "type": "Team Leader", "team": "Team 2"},
-    {"name": "<TEAM_2_MEMBER_1>", "phone": "+<COUNTRY_CODE><NUMBER>", "type": "Member", "team": "Team 2"},
+    # # TEAM 2
+    # {"name": "<TEAM_2_LEADER>", "phone": "+<COUNTRY_CODE><NUMBER>", "type": "Team Leader", "team": "Team 2"},
+    # {"name": "<TEAM_2_MEMBER_1>", "phone": "+<COUNTRY_CODE><NUMBER>", "type": "Member", "team": "Team 2"},
+    {"name": "Umang mishra", "phone": "<COUNTRY_CODE><NUMBER>", "type": "Solo",        "team": ""}
+
 ]
 
 # ── Message builder ───────────────────────────────────────────────────────────
